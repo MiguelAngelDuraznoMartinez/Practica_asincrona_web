@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presentación Asíncrona de Información</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Consulta Asíncrona de Productos</h1>
+    <p>Haz clic en el botón para cargar la información desde el servidor sin recargar la página.</p>
+
+    <button id="btnCargar">Cargar productos</button>
+
+    <form id="formAgregar" class="formulario" style="display: none;">
+      <h3> Agregar Nuevo Producto</h3>
+      <div class="inputs-form">
+        <input type="text" id="nuevoNombre" placeholder="Nombre del producto" required>
+        <input type="number" id="nuevoPrecio" placeholder="Precio" required>
+        <select id="nuevaCategoria" required>
+          <option value="" disabled selected>Selecciona categoría</option>
+          <option value="Tecnología">Tecnología</option>
+          <option value="Accesorios">Accesorios</option>
+          <option value="Audio">Audio</option>
+        </select>
+        <button type="submit" id="btnGuardar">Guardar</button>
+      </div>
+    </form>
+
+    <div id="controles" class="controles" style="display: none;">
+      <input type="text" id="buscador" placeholder=" Buscar por nombre...">
+      <select id="filtroCategoria">
+        <option value="Todas"> Todas las categorías</option>
+        <option value="Tecnología">Tecnología</option>
+        <option value="Accesorios">Accesorios</option>
+        <option value="Audio">Audio</option>
+      </select>
+    </div>
+
+    <div id="mensaje" class="mensaje"></div>
+    <section id="listaProductos" class="grid-productos"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
